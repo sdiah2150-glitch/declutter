@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fefce8"/><stop offset="1" stop-color="#fde68a"/></linearGradient></defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <g transform="translate(195 85)">
+    <rect x="0" y="0" width="210" height="280" rx="12" fill="#b45309"/>
+    <rect x="15" y="15" width="180" height="70" rx="6" fill="#fffbeb"/>
+    <text x="105" y="60" font-size="30" font-family="Arial" fill="#92400e" text-anchor="middle">∫ f(x)dx</text>
+    <g fill="#fef3c7">
+      <rect x="25" y="105" width="36" height="30" rx="5"/><rect x="72" y="105" width="36" height="30" rx="5"/><rect x="119" y="105" width="36" height="30" rx="5"/><rect x="166" y="105" width="20" height="30" rx="5"/>
+      <rect x="25" y="150" width="36" height="30" rx="5"/><rect x="72" y="150" width="36" height="30" rx="5"/><rect x="119" y="150" width="36" height="30" rx="5"/><rect x="166" y="150" width="20" height="30" rx="5"/>
+      <rect x="25" y="195" width="36" height="30" rx="5"/><rect x="72" y="195" width="36" height="30" rx="5"/><rect x="119" y="195" width="36" height="30" rx="5"/><rect x="166" y="195" width="20" height="30" rx="5"/>
+      <rect x="25" y="240" width="83" height="30" rx="5"/><rect x="119" y="240" width="67" height="30" rx="5"/>
+    </g>
+  </g>
+  <text x="300" y="410" font-size="26" font-family="Arial" fill="#92400e" text-anchor="middle">Buku Kalkulus · Ada Catatan</text>
+</svg>

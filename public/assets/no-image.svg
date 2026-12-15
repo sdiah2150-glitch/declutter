@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e8f5ef"/><stop offset="100%" stop-color="#cfe7db"/></linearGradient></defs>
+  <rect width="600" height="450" fill="url(#g)"/>
+  <g fill="#6aa58f" transform="translate(250 155)">
+    <path d="M18 18h64v44H18z" fill="none" stroke="#6aa58f" stroke-width="4"/>
+    <circle cx="35" cy="32" r="6"/>
+    <path d="M18 58l18-18 12 12 14-16 20 22" fill="none" stroke="#6aa58f" stroke-width="4"/>
+  </g>
+  <text x="300" y="275" font-family="Arial,Segoe UI,sans-serif" font-size="24" fill="#5a8f7c" text-anchor="middle">Belum ada foto</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef2ff"/><stop offset="1" stop-color="#c7d2fe"/></linearGradient></defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <g transform="translate(180 105)" fill="none" stroke="#312e81" stroke-width="18">
+    <path d="M40 170 V110 A100 100 0 0 1 240 110 V170" stroke-linecap="round"/>
+    <rect x="18" y="160" width="56" height="90" rx="22" fill="#4338ca" stroke="none"/>
+    <rect x="206" y="160" width="56" height="90" rx="22" fill="#4338ca" stroke="none"/>
+  </g>
+  <text x="300" y="410" font-size="26" font-family="Arial" fill="#3730a3" text-anchor="middle">Headphone · Fungsi Normal</text>
+</svg>
